@@ -8,8 +8,8 @@
 I analyzed a dataset of **12,000 students** to find out which factors are linked to dropping out of university. I validated the data and built a clean analysis view in MySQL, answered six questions with SQL, and then built a Power BI dashboard to show the results.
 
 ## 📊 Power BI Dashboard
-![Overview](dashboard/dashboard_overview.png)
-![Profile](dashboard/dashboard_profile.png)
+![Overview](dashboard_overview.png)
+![Profile](dashboard_profile.png)
 
 **The main question:** *Which students are most at risk of dropping out, and what can be seen early enough to help them?*
 
