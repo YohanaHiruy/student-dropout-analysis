@@ -7,6 +7,10 @@
 
 I analyzed a dataset of **12,000 students** to find out which factors are linked to dropping out of university. I validated the data and built a clean analysis view in MySQL, answered six questions with SQL, and then built a Power BI dashboard to show the results.
 
+## 📊 Power BI Dashboard
+![Overview](dashboard/dashboard_overview.png)
+![Profile](dashboard/dashboard_profile.png)
+
 **The main question:** *Which students are most at risk of dropping out, and what can be seen early enough to help them?*
 
 ## 🧹 Data Cleaning and Validation
@@ -96,13 +100,6 @@ Dropout rises steadily with weekly job hours.
 - These are **associations, not proof of cause.** For example, students may work more *because* of money pressure, and that pressure may be what drives dropout.
 - `sem2_gpa` and `final_gpa` are partly *results* of dropping out, so I treated them as descriptive and not as early predictors.
 - The non-binary group is small (258 students), so I avoided strong conclusions about it.
-
-## 📊 Power BI Dashboard
-
-> `[]`
-
-
-
 
 ## 👤 Author
 
